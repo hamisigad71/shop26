@@ -1,0 +1,41 @@
+@charset "UTF-8";
+@font-face {
+  font-family: "flaticon";
+  src: url("../fonts/flaticon.ttf") format("truetype"), url("../fonts/flaticon.woff") format("woff"), url("../fonts/flaticon.woff2") format("woff2"), url("../fonts/flaticon.eot#iefix") format("embedded-opentype"), url("../images/flaticon.svg#flaticon") format("svg");
+}
+
+i[class^="flaticon-"]:before, i[class*=" flaticon-"]:before {
+  font-family: flaticon !important;
+  font-style: normal;
+  font-weight: normal !important;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.flaticon-user:before {
+  content: "";
+}
+
+.flaticon-heart:before {
+  content: "";
+}
+
+.flaticon-shopping-bag:before {
+  content: "";
+}
+
+.flaticon-apple-black-logo:before {
+  content: "";
+}
+
+.flaticon-playstore:before {
+  content: "";
+}
+
+.flaticon-24-hours-support:before {
+  content: "";
+}
+/*# sourceMappingURL=flaticon.css.map */
